@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Uploader</title>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#222;background:#fff}a{color:#0b57d0}nav a{margin-right:16px}</style>
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<h1>Studio Uploader</h1>
+<p>Studio Uploader is a private desktop tool that its owner uses to upload and schedule videos on the owner's own YouTube channels.</p>
+<h2>What it does</h2>
+<ul>
+<li>Uploads video files from the owner's computer to a YouTube channel.</li>
+<li>Sets the title, description, tags, thumbnail and publish time.</li>
+<li>Checks which channel gave permission and the status of uploaded videos.</li>
+</ul>
+<h2>Why it asks for Google permission</h2>
+<p>It uses YouTube API Services, so the channel owner must allow access before it can upload. It is not offered to the public.</p>
+<p>Read the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+</body>
+</html>
